@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KPI — Центр цифровых образовательных технологий</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">KPI</div>
+        <nav>
+          <a href="#overview" class="nav-link active">Обзор</a>
+          <a href="#directions" class="nav-link">Направления</a>
+          <a href="#scale" class="nav-link">Шкала оценки</a>
+          <a href="#final" class="nav-link">Заключение</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="header">
+          <h1>Система KPI сотрудников</h1>
+          <p>Центр цифровых образовательных технологий университета</p>
+        </header>
+
+        <section id="overview" class="card notice">
+          <h2>Общие положения</h2>
+          <p>
+            Критерии KPI разработаны для оценки эффективности деятельности сотрудников,
+            повышения качества цифровизации образовательного процесса и стимулирования
+            внедрения современных информационных технологий.
+          </p>
+        </section>
+
+        <section class="metrics-grid" aria-label="Ключевые показатели">
+          <article class="card metric">
+            <h3>Uptime платформ</h3>
+            <p class="metric-value" data-value="96">96%</p>
+            <small>Бесперебойность ИС</small>
+          </article>
+          <article class="card metric">
+            <h3>Тренинги для учителей</h3>
+            <p class="metric-value" data-value="18">18</p>
+            <small>За текущий квартал</small>
+          </article>
+          <article class="card metric">
+            <h3>Инциденты ИБ</h3>
+            <p class="metric-value" data-value="2">2</p>
+            <small>Требуют анализа</small>
+          </article>
+          <article class="card metric">
+            <h3>Пилотные проекты</h3>
+            <p class="metric-value" data-value="7">7</p>
+            <small>В активной фазе</small>
+          </article>
+        </section>
+
+        <section id="directions" class="card">
+          <h2>Основные направления оценки</h2>
+          <div class="direction">
+            <h3>2.1. Эффективность работы информационных систем</h3>
+            <ul>
+              <li>Бесперебойная работа платформ (uptime, %)</li>
+              <li>Время устранения технических неполадок</li>
+              <li>Скорость ответа на обращения пользователей</li>
+            </ul>
+          </div>
+          <div class="direction">
+            <h3>2.2. Работа с учителями</h3>
+            <ul>
+              <li>Количество проведенных тренингов</li>
+              <li>Доля учителей, использующих цифровые инструменты (%)</li>
+              <li>Уровень удовлетворенности учителей</li>
+            </ul>
+          </div>
+          <div class="direction">
+            <h3>2.3. Информационная безопасность</h3>
+            <ul>
+              <li>Количество случаев, связанных с безопасностью</li>
+              <li>Система резервного копирования (backup)</li>
+              <li>Результаты аудита безопасности</li>
+            </ul>
+          </div>
+          <div class="direction">
+            <h3>2.4. Инновационная деятельность</h3>
+            <ul>
+              <li>Внедрение новых технологий</li>
+              <li>Количество пилотных проектов</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="scale" class="card">
+          <h2>Критерии оценки</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Диапазон</th>
+                <th>Оценка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>90–100%</td>
+                <td><span class="badge excellent">Отлично</span></td>
+              </tr>
+              <tr>
+                <td>75–89%</td>
+                <td><span class="badge good">Хорошо</span></td>
+              </tr>
+              <tr>
+                <td>60–74%</td>
+                <td><span class="badge fair">Удовлетворительно</span></td>
+              </tr>
+              <tr>
+                <td>Ниже 60%</td>
+                <td><span class="badge poor">Неудовлетворительно</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="final" class="card">
+          <h2>Заключительные положения</h2>
+          <p>
+            Результаты KPI служат основой для мотивации сотрудников, повышения
+            эффективности деятельности и совершенствования работы центра.
+          </p>
+          <p>
+            Оценка проводится регулярно: ежемесячно или ежеквартально. Документ
+            предназначен для внутреннего использования.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

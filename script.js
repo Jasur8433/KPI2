@@ -1,17 +1,21 @@
-const values = document.querySelectorAll('.metric-value');
+const monthsRu = [
+  'январь',
+  'февраль',
+  'март',
+  'апрель',
+  'май',
+  'июнь',
+  'июль',
+  'август',
+  'сентябрь',
+  'октябрь',
+  'ноябрь',
+  'декабрь'
+];
 
-values.forEach((el) => {
-  const target = Number(el.dataset.value || 0);
-  let current = 0;
-  const step = Math.max(1, Math.round(target / 30));
+const now = new Date();
+const monthLabel = document.getElementById('monthLabel');
 
-  const timer = setInterval(() => {
-    current += step;
-    if (current >= target) {
-      current = target;
-      clearInterval(timer);
-    }
-
-    el.textContent = el.textContent.includes('%') ? `${current}%` : `${current}`;
-  }, 20);
-});
+if (monthLabel) {
+  monthLabel.textContent = `${monthsRu[now.getMonth()]} ${now.getFullYear()}`;
+}
